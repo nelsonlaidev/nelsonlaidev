@@ -1,43 +1,7 @@
-[![Nelson Lai's GitHub Banner](https://nelsonlai.dev/images/banner.png)](https://nelsonlai.dev)
+[![NL–01, a silver desktop device with a rotary dial and the Hong Kong skyline on its display](./assets/nl-01.png)](https://nelsonlai.dev)
 
-<!-- Added base=23542 which is from my old username -->
+I’m Nelson. I build websites and developer tools in Hong Kong.
 
-[![Visits Badge](https://komarev.com/ghpvc/?username=nelsonlaidev&label=Profile%20views&color=red&style=for-the-badge&base=23542)](https://nelsonlai.dev)
-[![](https://wakatime.com/badge/user/8747fe60-b1f6-4787-b726-bfea4896868a.svg?style=for-the-badge)](https://wakatime.com/@nelsonlaidev)
+I gave my portfolio a dial. Turn it to browse my projects, then press the orange key to open one.
 
-<h2>Hi 👋, my name is Nelson Lai</h2>
-<h3>full stack engineer</h3>
-
-- I'm currently working on [nelsonlai.dev](https://github.com/nelsonlaidev/nelsonlai.dev)
-
-- I'm currently learning **Next.js**
-
-- All of my projects are available at [https://nelsonlai.dev/projects](https://nelsonlai.dev/projects)
-
-- I regularly write articles on [nelsonlai.dev/blog](https://nelsonlai.dev/blog)
-
-- Ask me about **React, Next.js, Node.js**
-
-- How to reach me **me@nelsonlai.dev**
-
-### Weekly development breakdown
-
-<!--START_SECTION:waka-->
-
-```txt
-Total Time: 68 hrs 16 mins
-
-TypeScript    31 hrs 48 mins        ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣦⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   42.15 %
-Markdown      13 hrs 53 mins        ⣿⣿⣿⣿⣶⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   18.42 %
-Other         7 hrs 9 mins          ⣿⣿⣤⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   09.49 %
-JSON          5 hrs 38 mins         ⣿⣷⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   07.47 %
-YAML          4 hrs 55 mins         ⣿⣶⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀⣀   06.54 %
-```
-
-<!--END_SECTION:waka-->
-
----
-
-<p align="center">
-Made with ❤️ in Hong Kong
-</p>
+[Try the dial](https://nelsonlai.dev) · [Blog](https://nelsonlai.dev/blog) · [Email](mailto:me@nelsonlai.dev)
