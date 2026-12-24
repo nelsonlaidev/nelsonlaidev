@@ -1,4 +1,4 @@
-[![NL–01, a silver desktop device with a rotary dial and the Hong Kong skyline on its display](./assets/nl-01.png)](https://nelsonlai.dev)
+[![NL–01, a silver desktop device with a rotary dial and the Hong Kong skyline on its display](./assets/banner.png)](https://nelsonlai.dev)
 
 I’m Nelson. I build websites and developer tools in Hong Kong.
 
